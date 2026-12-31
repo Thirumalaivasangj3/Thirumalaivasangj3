@@ -26,7 +26,14 @@
 
 <div align="center">
 
-<img src="./assets/skills-3d.svg" width="100%" alt="React, JavaScript, Python, FastAPI, Node.js, Docker, Kubernetes, AWS, MySQL, Firebase, LangChain, n8n, LLM, Git, Figma" />
+<img src="https://skillicons.dev/icons?i=react,js,python,fastapi,nodejs,docker,kubernetes,aws,mysql,firebase,git,figma&perline=6" alt="React, JavaScript, Python, FastAPI, Node.js, Docker, Kubernetes, AWS, MySQL, Firebase, Git, Figma" />
+
+<br/>
+<br/>
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-6A0DAD?style=for-the-badge&logoColor=white)
 
 </div>
 
