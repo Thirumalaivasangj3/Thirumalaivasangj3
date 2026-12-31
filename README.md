@@ -58,21 +58,12 @@
 
 <br/>
 
-## Let's Connect
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thirumalaivasangj3/)
-[![Gmail](https://img.shields.io/badge/thirumalaivasangj%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
-
-<br/>
-
-*Turning caffeine into deployable code since 2021*
-
-![Full-Time](https://img.shields.io/badge/Open_to-Full--Time_Roles-2563EB?style=flat-square)
-![Collaborations](https://img.shields.io/badge/Open_to-Collaborations-12877f?style=flat-square)
-![Open Source](https://img.shields.io/badge/Open_to-Open_Source-7C3AED?style=flat-square)
+<img src="./assets/closing.svg" width="100%" alt="Turning caffeine into deployable code since 2021. Open to full-time roles, collaboration and open source." />
 
 </div>
+
+<br/>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=27AE60&height=140&section=footer)
