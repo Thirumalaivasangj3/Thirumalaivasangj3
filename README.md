@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=27AE60&height=220&section=header&text=Thirumalaivasan%20GJ&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Full-Stack%20Developer%20%7C%20AI%20Systems%20%7C%20Cloud%20%2B%20DevOps%20Engineer&descSize=16&descAlignY=65&descColor=d4f0e4)
+![header](https://capsule-render.vercel.app/api?type=waving&color=27AE60&height=220&section=header&text=Thirumalaivasan%20GJ&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Generative%20AI%20%7C%20Full-Stack%20Developer%20%7C%20Cloud%20%2B%20DevOps%20Engineer&descSize=16&descAlignY=65&descColor=d4f0e4)
 
 <br/>
 
@@ -20,14 +20,14 @@
 
 ```yaml
 name        : Thirumalaivasan GJ
-role        : Full-Stack Developer | AI Systems | Cloud + DevOps Engineer
+role        : Generative AI & Full-Stack Developer | Cloud & DevOps
 education   : B.Tech CSE @ SRM Institute of Science and Technology (2022-2026)
 location    : Chennai, India
 
 interests:
-  - Distributed Systems + Container Orchestration
-  - Agentic AI + LLM Tooling
-  - Scalable Architecture Design
+  - Generative AI + LLM Applications
+  - RAG Pipelines + AI Systems
+  - Cloud Infrastructure + DevOps
 
 motto       : "Ship fast. Ship reliably. Ship often."
 ```
@@ -39,6 +39,11 @@ motto       : "Ship fast. Ship reliably. Ship often."
 ## Tech Stack
 
 <div align="center">
+
+<img src="./assets/hero-3d.svg" width="100%" alt="Rotating 3D cube with Python, React, FastAPI, LangChain, Docker, Kubernetes, AWS and Node.js orbiting it" />
+
+<br/>
+<br/>
 
 <img src="https://skillicons.dev/icons?i=react,js,python,fastapi,nodejs,docker,kubernetes,aws,mysql,firebase,git,figma&perline=6" />
 
@@ -72,7 +77,34 @@ motto       : "Ship fast. Ship reliably. Ship often."
 
 <br/>
 
-![streak](https://github-readme-streak-stats.herokuapp.com?user=thirumalaivasangj3&theme=github-dark-blue&hide_border=true&background=0d1117&ring=27AE60&fire=6fcf97&currStreakLabel=27AE60)
+![streak](https://streak-stats.demolab.com?user=thirumalaivasangj3&theme=github-dark-blue&hide_border=true&background=0d1117&ring=27AE60&fire=6fcf97&currStreakLabel=27AE60)
+
+</div>
+
+<br/>
+
+---
+
+## Contributions in 3D
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/contributions-3d.svg" width="100%" alt="3D graph of my GitHub contributions" />
+
+</div>
+
+<br/>
+
+---
+
+## Contributions — Snake Edition
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/snake.svg" width="100%" alt="Snake animation of my GitHub contributions" />
+</picture>
 
 </div>
 
@@ -87,16 +119,6 @@ motto       : "Ship fast. Ship reliably. Ship often."
 > My GitHub contribution grid rendered as a Space Invaders battlefield.
 
 [![Space Invaders](./assets/game.gif)](https://github.com/thirumalaivasangj3)
-
-<!--
-After running the GitHub Action workflow, replace the above line with:
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thirumalaivasangj3/thirumalaivasangj3/output/github-contribution-grid-space-invaders-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thirumalaivasangj3/thirumalaivasangj3/output/github-contribution-grid-space-invaders.svg" />
-  <img alt="Space Invaders Contributions" src="https://raw.githubusercontent.com/thirumalaivasangj3/thirumalaivasangj3/output/github-contribution-grid-space-invaders.svg" />
-</picture>
--->
 
 </div>
 
