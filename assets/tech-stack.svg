@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" role="img" aria-label="React, JavaScript, Python, FastAPI, Node.js, Docker, Kubernetes, AWS, MySQL, Firebase, LangChain, n8n, LLM, Git and Figma">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #1f2937; }
+    .line { fill: none; stroke: #e2e8f0; stroke-width: 1.5; }
+    .lc { color: #1C3C3C; }
+    .left { animation: left 32s linear infinite; }
+    .right { animation: right 32s linear infinite; }
+    @keyframes left { from { transform: translateX(0); } to { transform: translateX(-1280px); } }
+    @keyframes right { from { transform: translateX(-1120px); } to { transform: translateX(0); } }
+
+    /* Colours for dark mode */
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .line { stroke: #30363d; }
+      .lc { color: #4fb8a8; }
+    }
+    @media (prefers-reduced-motion: reduce) { .left, .right { animation-play-state: paused; } }
+  </style>
+
+  <defs>
+    <!-- Fades the skills out at both edges -->
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000"/><stop offset=".08" stop-color="#ffffff"/>
+      <stop offset=".92" stop-color="#ffffff"/><stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="edges" maskUnits="userSpaceOnUse" x="12" y="0" width="876" height="180">
+      <rect x="12" y="0" width="876" height="180" fill="url(#fade)"/>
+    </mask>
+
+    <!-- One label. It takes the colour set on each skill -->
+    <g id="pill">
+      <rect width="146" height="46" rx="23" fill="currentColor" fill-opacity=".1" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="25" cy="23" r="6" fill="currentColor"/>
+    </g>
+
+    <g id="row1">
+      <g transform="translate(0 0)" color="#61DAFB"><use href="#pill"/><text x="42" y="29">React</text></g>
+      <g transform="translate(160 0)" color="#E8C600"><use href="#pill"/><text x="42" y="29">JavaScript</text></g>
+      <g transform="translate(320 0)" color="#3776AB"><use href="#pill"/><text x="42" y="29">Python</text></g>
+      <g transform="translate(480 0)" color="#009688"><use href="#pill"/><text x="42" y="29">FastAPI</text></g>
+      <g transform="translate(640 0)" color="#5FA04E"><use href="#pill"/><text x="42" y="29">Node.js</text></g>
+      <g transform="translate(800 0)" color="#2496ED"><use href="#pill"/><text x="42" y="29">Docker</text></g>
+      <g transform="translate(960 0)" color="#326CE5"><use href="#pill"/><text x="42" y="29">Kubernetes</text></g>
+      <g transform="translate(1120 0)" color="#FF9900"><use href="#pill"/><text x="42" y="29">AWS</text></g>
+    </g>
+
+    <g id="row2">
+      <g transform="translate(0 0)" class="lc"><use href="#pill"/><text x="42" y="29">LangChain</text></g>
+      <g transform="translate(160 0)" color="#EA4B71"><use href="#pill"/><text x="42" y="29">n8n</text></g>
+      <g transform="translate(320 0)" color="#8B3FD9"><use href="#pill"/><text x="42" y="29">LLM</text></g>
+      <g transform="translate(480 0)" color="#4479A1"><use href="#pill"/><text x="42" y="29">MySQL</text></g>
+      <g transform="translate(640 0)" color="#FFA611"><use href="#pill"/><text x="42" y="29">Firebase</text></g>
+      <g transform="translate(800 0)" color="#F05032"><use href="#pill"/><text x="42" y="29">Git</text></g>
+      <g transform="translate(960 0)" color="#A259FF"><use href="#pill"/><text x="42" y="29">Figma</text></g>
+    </g>
+  </defs>
+
+  <rect class="line" x="10" y="5" width="880" height="170" rx="16"/>
+
+  <g mask="url(#edges)">
+    <g transform="translate(20 32)"><g class="left"><use href="#row1"/><use href="#row1" x="1280"/></g></g>
+    <g transform="translate(20 102)"><g class="right"><use href="#row2"/><use href="#row2" x="1120"/></g></g>
+  </g>
+</svg>
