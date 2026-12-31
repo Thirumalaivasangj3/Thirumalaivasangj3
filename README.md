@@ -36,8 +36,6 @@
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=thirumalaivasangj3&show_icons=true&rank_icon=github&border_radius=16&bg_color=ffffff&border_color=e2e8f0&title_color=12877f&icon_color=7C3AED&text_color=334155&ring_color=12877f)
-&nbsp;
 ![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thirumalaivasangj3&layout=compact&border_radius=16&bg_color=ffffff&border_color=e2e8f0&title_color=12877f&text_color=334155)
 
 <br/>
@@ -71,8 +69,8 @@
 
 *Turning caffeine into deployable code since 2021*
 
+![Full-Time](https://img.shields.io/badge/Open_to-Full--Time_Roles-2563EB?style=flat-square)
 ![Collaborations](https://img.shields.io/badge/Open_to-Collaborations-12877f?style=flat-square)
-![Internships](https://img.shields.io/badge/Open_to-Internships-2563EB?style=flat-square)
 ![Open Source](https://img.shields.io/badge/Open_to-Open_Source-7C3AED?style=flat-square)
 
 </div>
