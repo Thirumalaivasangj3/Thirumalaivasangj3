@@ -31,8 +31,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#27AE60&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
-            dist/snake-dark.svg?color_snake=#6fcf97&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            dist/snake.svg?color_snake=#27AE60&color_dots=#ebfaf1,#b9edcf,#6fe0a2,#27AE60,#14713c
+            dist/snake-dark.svg?color_snake=#ffffff&color_dots=#12291c,#14713c,#27AE60,#6fe0a2,#d3f9e3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -43,7 +43,7 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
 
       - name: Add 3D graph to output
-        run: cp profile-3d-contrib/profile-night-green.svg dist/contributions-3d.svg
+        run: cp profile-3d-contrib/profile-green-animate.svg dist/contributions-mint.svg
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4

@@ -4,17 +4,15 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thirumalaivasangj3)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thirumalaivasangj3)
-[![Live Project](https://img.shields.io/badge/Live_Project-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://travelplanner.chennaimetrorail.org/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-27AE60?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thirumalaivasangj3)
+[![GitHub](https://img.shields.io/badge/GitHub-27AE60?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thirumalaivasangj3)
+[![Live Project](https://img.shields.io/badge/Live_Project-27AE60?style=for-the-badge&logo=googlechrome&logoColor=white)](https://travelplanner.chennaimetrorail.org/)
+[![Email](https://img.shields.io/badge/Email-27AE60?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=thirumalaivasangj3&label=Profile+Views&color=27AE60&style=for-the-badge)
 
 </div>
 
 <br/>
-
----
 
 ## `> whoami`
 
@@ -34,72 +32,56 @@ motto       : "Ship fast. Ship reliably. Ship often."
 
 <br/>
 
----
+## What I Do
+
+<div align="center">
+
+<img src="./assets/orb-3d.svg" width="100%" alt="Glossy 3D globe orbited by Generative AI, RAG Pipelines, LLM Apps, Full-Stack, Cloud and DevOps" />
+
+</div>
+
+<br/>
 
 ## Tech Stack
 
 <div align="center">
 
-<img src="./assets/hero-3d.svg" width="100%" alt="Rotating 3D cube with Python, React, FastAPI, LangChain, Docker, Kubernetes, AWS and Node.js orbiting it" />
-
-<br/>
-<br/>
-
-<img src="https://skillicons.dev/icons?i=react,js,python,fastapi,nodejs,docker,kubernetes,aws,mysql,firebase,git,figma&perline=6" />
-
-<br/>
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM-6A0DAD?style=for-the-badge&logoColor=white)
+<img src="./assets/skills-3d.svg" width="100%" alt="React, JavaScript, Python, FastAPI, Node.js, Docker, Kubernetes, AWS, MySQL, Firebase, LangChain, n8n, LLM, Git, Figma" />
 
 </div>
 
 <br/>
-
-<div align="center">
-
-![marquee](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2000&pause=200&color=27AE60&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=30&lines=React+%7C+JavaScript+%7C+Python+%7C+FastAPI+%7C+Node.js;Docker+%7C+Kubernetes+%7C+AWS+%7C+MySQL+%7C+Firebase;LangChain+%7C+n8n+%7C+LLM+%7C+Git+%7C+Figma)
-
-</div>
-
-<br/>
-
----
 
 ## GitHub Analytics
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=thirumalaivasangj3&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=27AE60&icon_color=6fcf97&text_color=c9d1d9&ring_color=27AE60)
+![stats](https://github-readme-stats.vercel.app/api?username=thirumalaivasangj3&show_icons=true&rank_icon=github&hide_border=true&border_radius=16&bg_color=effcf5&title_color=1f8f4e&icon_color=27AE60&text_color=14532d&ring_color=27AE60)
 &nbsp;
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thirumalaivasangj3&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=27AE60&text_color=c9d1d9)
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thirumalaivasangj3&layout=compact&hide_border=true&border_radius=16&bg_color=effcf5&title_color=1f8f4e&text_color=14532d)
 
 <br/>
 
-![streak](https://streak-stats.demolab.com?user=thirumalaivasangj3&theme=github-dark-blue&hide_border=true&background=0d1117&ring=27AE60&fire=6fcf97&currStreakLabel=27AE60)
+![streak](https://streak-stats.demolab.com?user=thirumalaivasangj3&hide_border=true&border_radius=16&background=effcf5&ring=27AE60&fire=27AE60&currStreakLabel=1f8f4e&currStreakNum=14532d&sideNums=14532d&sideLabels=1f8f4e&dates=3d7a58)
+
+<br/>
+<br/>
+
+<img src="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/contributions-mint.svg" width="100%" alt="3D graph of my GitHub contributions" />
 
 </div>
 
 <br/>
 
----
-
-## Contributions in 3D
+## Contributions — Space Invaders Edition
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/contributions-3d.svg" width="100%" alt="3D graph of my GitHub contributions" />
+> My GitHub contribution grid rendered as a Space Invaders battlefield.
 
-</div>
+[![Space Invaders](./assets/game.gif)](https://github.com/thirumalaivasangj3)
 
 <br/>
-
----
-
-## Contributions — Snake Edition
-
-<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/snake-dark.svg" />
@@ -110,34 +92,14 @@ motto       : "Ship fast. Ship reliably. Ship often."
 
 <br/>
 
----
-
-## Contributions — Space Invaders Edition
-
-<div align="center">
-
-> My GitHub contribution grid rendered as a Space Invaders battlefield.
-
-[![Space Invaders](./assets/game.gif)](https://github.com/thirumalaivasangj3)
-
-</div>
-
-<br/>
-
----
-
 ## Let's Connect
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thirumalaivasangj3/)
-[![Gmail](https://img.shields.io/badge/thirumalaivasangj%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-27AE60?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thirumalaivasangj3/)
+[![Gmail](https://img.shields.io/badge/thirumalaivasangj%40gmail.com-27AE60?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
 
 <br/>
-
-<div align="center">
 
 *Turning caffeine into deployable code since 2021*
 
