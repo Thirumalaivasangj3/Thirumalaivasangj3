@@ -51,11 +51,6 @@
 
 ![streak](https://streak-stats.demolab.com?user=thirumalaivasangj3&border_radius=16&background=ffffff&border=e2e8f0&stroke=e2e8f0&ring=12877f&fire=F59E0B&currStreakLabel=12877f&currStreakNum=1e293b&sideNums=1e293b&sideLabels=334155&dates=64748b)
 
-<br/>
-<br/>
-
-<img src="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/contributions-mint.svg" width="100%" alt="3D graph of my GitHub contributions" />
-
 </div>
 
 <br/>
