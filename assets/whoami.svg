@@ -1,72 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 445" role="img" aria-label="Terminal showing the profile of Thirumalaivasan GJ">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-label="Terminal showing the profile of Thirumalaivasan GJ">
   <style>
-    text { font-family: 'SF Mono', Menlo, Consolas, 'Courier New', monospace; font-size: 16px; fill: #e2e8f0; }
-    .key { fill: #93CB9D; font-weight: 700; }
-    .dim { fill: #64748b; }
-    .str { fill: #fcd34d; }
-    .cover { fill: #0f172a; animation: type .8s steps(40) both; }
-    .cursor { fill: #93CB9D; animation: blink 1s steps(1) infinite; }
-    @keyframes type { from { transform: translateX(0); } to { transform: translateX(860px); } }
+    text { font-family: 'SF Mono', Menlo, Consolas, 'Courier New', monospace; font-size: 16px; fill: #1f2937; }
+    .key { fill: #3f8f55; font-weight: 700; }
+    .dim { fill: #94a3b8; }
+    .str { fill: #b45309; }
+    .title { font-size: 14px; fill: #64748b; text-anchor: middle; }
+    .line { fill: none; stroke: #e2e8f0; stroke-width: 1.5; }
+    .cursor { fill: #3f8f55; animation: blink 1s steps(1) infinite; }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .cover { display: none; } .cursor { animation: none; } }
+
+    /* Colours for dark mode */
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .key, .cursor { fill: #93CB9D; }
+      .dim, .title { fill: #8b949e; }
+      .str { fill: #fcd34d; }
+      .line { stroke: #30363d; }
+    }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
   </style>
 
+  <!-- Each clip widens to create the typing effect -->
   <defs>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#475569"/><stop offset="1" stop-color="#1e293b"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#93CB9D"/><stop offset="1" stop-color="#5f9f6c"/>
-    </linearGradient>
-    <radialGradient id="shadow">
-      <stop offset="0" stop-color="#0f172a" stop-opacity=".35"/><stop offset="1" stop-color="#0f172a" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="win"><rect x="15" y="8" width="870" height="405" rx="18"/></clipPath>
+    <clipPath id="t0"><rect x="60" y="60" width="0" height="28"><animate attributeName="width" from="0" to="120" begin="0.4s" dur="0.7s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t1"><rect x="35" y="97" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="1.3s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t2"><rect x="35" y="123" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="1.9s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t3"><rect x="35" y="149" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="2.5s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t4"><rect x="35" y="175" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="3.1s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t5"><rect x="35" y="211" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="3.7s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t6"><rect x="35" y="237" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="4.2s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t7"><rect x="35" y="263" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="4.7s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t8"><rect x="35" y="289" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="5.2s" dur="0.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="t9"><rect x="35" y="325" width="0" height="28"><animate attributeName="width" from="0" to="840" begin="5.8s" dur="0.8s" fill="freeze"/></rect></clipPath>
   </defs>
 
-  <!-- Shadow and 3D edge -->
-  <ellipse cx="450" cy="425" rx="430" ry="18" fill="url(#shadow)"/>
-  <rect x="15" y="18" width="870" height="405" rx="18" fill="url(#edge)"/>
+  <!-- Border and title bar -->
+  <rect class="line" x="10" y="5" width="880" height="390" rx="16"/>
+  <path class="line" d="M10,45 H890"/>
+  <circle cx="36" cy="25" r="6.5" fill="#ff5f57"/>
+  <circle cx="58" cy="25" r="6.5" fill="#febc2e"/>
+  <circle cx="80" cy="25" r="6.5" fill="#28c840"/>
+  <text class="title" x="450" y="30">thirumalaivasan@github</text>
 
-  <g clip-path="url(#win)">
-    <rect x="15" y="8" width="870" height="405" fill="#0f172a"/>
+  <!-- Content -->
+  <text x="40" y="80" class="key">&gt;</text>
+  <g clip-path="url(#t0)"><text x="60" y="80">whoami</text></g>
 
-    <!-- Title bar -->
-    <rect x="15" y="8" width="870" height="42" fill="url(#bar)"/>
-    <rect x="15" y="8" width="870" height="1.5" fill="#ffffff" opacity=".35"/>
-    <circle cx="42" cy="29" r="7" fill="#ff5f57"/>
-    <circle cx="65" cy="29" r="7" fill="#febc2e"/>
-    <circle cx="88" cy="29" r="7" fill="#28c840"/>
-    <text x="450" y="34" text-anchor="middle" class="dim" style="fill:#cbd5e1;font-size:14px">thirumalaivasan@github</text>
+  <g clip-path="url(#t1)"><text y="116"><tspan x="40" class="key">name</tspan><tspan x="160" class="dim">:</tspan><tspan x="185">Thirumalaivasan GJ</tspan></text></g>
+  <g clip-path="url(#t2)"><text y="142"><tspan x="40" class="key">role</tspan><tspan x="160" class="dim">:</tspan><tspan x="185">Generative AI &amp; Full-Stack Developer | Cloud &amp; DevOps</tspan></text></g>
+  <g clip-path="url(#t3)"><text y="168"><tspan x="40" class="key">education</tspan><tspan x="160" class="dim">:</tspan><tspan x="185">B.Tech CSE @ SRM Institute of Science and Technology (2022-2026)</tspan></text></g>
+  <g clip-path="url(#t4)"><text y="194"><tspan x="40" class="key">location</tspan><tspan x="160" class="dim">:</tspan><tspan x="185">Chennai, India</tspan></text></g>
 
-    <!-- Content -->
-    <text x="45" y="84"><tspan class="key">&gt;</tspan> whoami</text>
+  <g clip-path="url(#t5)"><text y="230"><tspan x="40" class="key">interests</tspan><tspan x="160" class="dim">:</tspan></text></g>
+  <g clip-path="url(#t6)"><text y="256"><tspan x="60" class="dim">-</tspan><tspan x="80">Generative AI + LLM Applications</tspan></text></g>
+  <g clip-path="url(#t7)"><text y="282"><tspan x="60" class="dim">-</tspan><tspan x="80">RAG Pipelines + AI Systems</tspan></text></g>
+  <g clip-path="url(#t8)"><text y="308"><tspan x="60" class="dim">-</tspan><tspan x="80">Cloud Infrastructure + DevOps</tspan></text></g>
 
-    <text y="120"><tspan x="45" class="key">name</tspan><tspan x="165" class="dim">:</tspan><tspan x="190">Thirumalaivasan GJ</tspan></text>
-    <text y="146"><tspan x="45" class="key">role</tspan><tspan x="165" class="dim">:</tspan><tspan x="190">Generative AI &amp; Full-Stack Developer | Cloud &amp; DevOps</tspan></text>
-    <text y="172"><tspan x="45" class="key">education</tspan><tspan x="165" class="dim">:</tspan><tspan x="190">B.Tech CSE @ SRM Institute of Science and Technology (2022-2026)</tspan></text>
-    <text y="198"><tspan x="45" class="key">location</tspan><tspan x="165" class="dim">:</tspan><tspan x="190">Chennai, India</tspan></text>
+  <g clip-path="url(#t9)"><text y="344"><tspan x="40" class="key">motto</tspan><tspan x="160" class="dim">:</tspan><tspan x="185" class="str">"Ship fast. Ship reliably. Ship often."</tspan></text></g>
 
-    <text y="236"><tspan x="45" class="key">interests</tspan><tspan x="165" class="dim">:</tspan></text>
-    <text y="262"><tspan x="65" class="dim">-</tspan><tspan x="85">Generative AI + LLM Applications</tspan></text>
-    <text y="288"><tspan x="65" class="dim">-</tspan><tspan x="85">RAG Pipelines + AI Systems</tspan></text>
-    <text y="314"><tspan x="65" class="dim">-</tspan><tspan x="85">Cloud Infrastructure + DevOps</tspan></text>
-
-    <text y="352"><tspan x="45" class="key">motto</tspan><tspan x="165" class="dim">:</tspan><tspan x="190" class="str">"Ship fast. Ship reliably. Ship often."</tspan></text>
-
-    <text x="45" y="388" class="key">&gt;</text>
-    <rect class="cursor" x="64" y="374" width="10" height="18"/>
-
-    <!-- Covers slide away to create the typing effect -->
-    <rect class="cover" x="62" y="66" width="820" height="25" style="animation-delay:.4s"/>
-    <rect class="cover" x="40" y="102" width="842" height="25" style="animation-delay:1.3s"/>
-    <rect class="cover" x="40" y="128" width="842" height="25" style="animation-delay:1.9s"/>
-    <rect class="cover" x="40" y="154" width="842" height="25" style="animation-delay:2.5s"/>
-    <rect class="cover" x="40" y="180" width="842" height="25" style="animation-delay:3.1s"/>
-    <rect class="cover" x="40" y="218" width="842" height="25" style="animation-delay:3.7s"/>
-    <rect class="cover" x="40" y="244" width="842" height="25" style="animation-delay:4.2s"/>
-    <rect class="cover" x="40" y="270" width="842" height="25" style="animation-delay:4.7s"/>
-    <rect class="cover" x="40" y="296" width="842" height="25" style="animation-delay:5.2s"/>
-    <rect class="cover" x="40" y="334" width="842" height="25" style="animation-delay:5.8s"/>
-  </g>
+  <text x="40" y="378" class="key">&gt;</text>
+  <rect class="cursor" x="60" y="364" width="10" height="18"/>
 </svg>
