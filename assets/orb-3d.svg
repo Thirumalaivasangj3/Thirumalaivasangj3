@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-label="Glossy 3D globe orbited by Generative AI, RAG Pipelines, LLM Apps, Full-Stack, Cloud and DevOps">
   <style>
-    text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #14532d; text-anchor: middle; }
-    .x { animation: side 12s cubic-bezier(.37,0,.63,1) infinite alternate; }
-    .y { animation: depth 12s cubic-bezier(.37,0,.63,1) infinite alternate; }
-    .f { animation: front 12s linear infinite alternate; }
-    .b { animation: back 12s linear infinite alternate; }
+    text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #1e293b; text-anchor: middle; }
+    .n1 { --d: 0s; } .n2 { --d: -4s; } .n3 { --d: -8s; } .n4 { --d: -12s; } .n5 { --d: -16s; } .n6 { --d: -20s; }
+    .x { animation: side 12s cubic-bezier(.37,0,.63,1) infinite alternate; animation-delay: var(--d); }
+    .y { animation: depth 12s cubic-bezier(.37,0,.63,1) infinite alternate; animation-delay: calc(var(--d) - 6s); }
+    .f { animation: front 12s linear infinite alternate; animation-delay: calc(var(--d) - 6s); }
+    .b { animation: back 12s linear infinite alternate; animation-delay: calc(var(--d) - 6s); }
     .m { animation: spin 12s cubic-bezier(.37,0,.63,1) infinite; vector-effect: non-scaling-stroke; }
     .bob { animation: bob 4s ease-in-out infinite alternate; }
     @keyframes side { from { transform: translateX(-320px); } to { transform: translateX(320px); } }
@@ -18,48 +19,46 @@
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#effcf5"/><stop offset="1" stop-color="#c5f0d7"/>
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#f8fafc"/><stop offset="1" stop-color="#e2ecea"/>
     </linearGradient>
     <radialGradient id="ball" cx=".5" cy=".5" r=".55" fx=".32" fy=".26">
-      <stop offset="0" stop-color="#ffffff"/><stop offset=".16" stop-color="#d3f9e3"/>
-      <stop offset=".45" stop-color="#6fe0a2"/><stop offset=".76" stop-color="#27AE60"/>
-      <stop offset="1" stop-color="#11602f"/>
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".16" stop-color="#cdf3ee"/>
+      <stop offset=".45" stop-color="#4fc3b5"/><stop offset=".76" stop-color="#12877f"/>
+      <stop offset="1" stop-color="#0a4a4d"/>
     </radialGradient>
     <radialGradient id="rim" cx=".45" cy=".4" r=".62">
-      <stop offset=".8" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#d9ffe9" stop-opacity=".6"/>
+      <stop offset=".8" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#c8fff5" stop-opacity=".55"/>
     </radialGradient>
     <radialGradient id="shine">
       <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="shadow">
-      <stop offset="0" stop-color="#0d3b22" stop-opacity=".38"/><stop offset="1" stop-color="#0d3b22" stop-opacity="0"/>
+      <stop offset="0" stop-color="#0f172a" stop-opacity=".32"/><stop offset="1" stop-color="#0f172a" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#ecfcf3"/><stop offset="1" stop-color="#b9edcf"/>
-    </linearGradient>
-    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e2e8f0"/>
     </linearGradient>
     <clipPath id="globe"><circle r="88"/></clipPath>
     <clipPath id="card"><rect width="900" height="440" rx="22"/></clipPath>
 
+    <!-- The lower edge takes the colour set on each label -->
     <g id="cap">
-      <rect x="-75" y="-16" width="150" height="42" rx="21" fill="#1f8f4e"/>
-      <rect x="-75" y="-21" width="150" height="42" rx="21" fill="url(#face)" stroke="#8fdcb0"/>
-      <rect x="-62" y="-18" width="124" height="15" rx="7.5" fill="url(#gloss)"/>
+      <rect x="-75" y="-15" width="150" height="42" rx="21"/>
+      <rect x="-75" y="-21" width="150" height="42" rx="21" fill="url(#face)" stroke="#cbd5e1"/>
+      <rect x="-60" y="-18" width="120" height="13" rx="6.5" fill="#ffffff" opacity=".8"/>
     </g>
-    <g id="c1"><use href="#cap"/><text y="6">Generative AI</text></g>
-    <g id="c2"><use href="#cap"/><text y="6">RAG Pipelines</text></g>
-    <g id="c3"><use href="#cap"/><text y="6">LLM Apps</text></g>
-    <g id="c4"><use href="#cap"/><text y="6">Full-Stack</text></g>
-    <g id="c5"><use href="#cap"/><text y="6">Cloud</text></g>
-    <g id="c6"><use href="#cap"/><text y="6">DevOps</text></g>
+    <g id="c1"><use href="#cap" fill="#7C3AED"/><text y="6">Generative AI</text></g>
+    <g id="c2"><use href="#cap" fill="#2563EB"/><text y="6">RAG Pipelines</text></g>
+    <g id="c3"><use href="#cap" fill="#DB2777"/><text y="6">LLM Apps</text></g>
+    <g id="c4"><use href="#cap" fill="#0EA5E9"/><text y="6">Full-Stack</text></g>
+    <g id="c5"><use href="#cap" fill="#F59E0B"/><text y="6">Cloud</text></g>
+    <g id="c6"><use href="#cap" fill="#EF4444"/><text y="6">DevOps</text></g>
     <ellipse id="s" cy="100" rx="80" ry="13" fill="url(#shadow)"/>
   </defs>
 
   <g clip-path="url(#card)">
     <rect width="900" height="440" fill="url(#bg)"/>
-    <ellipse cx="450" cy="330" rx="430" ry="105" fill="#ffffff" opacity=".55"/>
+    <ellipse cx="450" cy="330" rx="430" ry="105" fill="#ffffff" opacity=".6"/>
 
     <!-- Small floating beads -->
     <g class="bob"><circle cx="95" cy="80" r="15" fill="url(#ball)"/><circle cx="815" cy="350" r="11" fill="url(#ball)"/></g>
@@ -69,20 +68,20 @@
     <g transform="translate(450 205)">
       <!-- Floor shadows -->
       <ellipse cy="108" rx="125" ry="24" fill="url(#shadow)"/>
-      <g class="x"><g class="y" style="animation-delay:-6s"><use href="#s"/></g></g>
-      <g class="x" style="animation-delay:-4s"><g class="y" style="animation-delay:-10s"><use href="#s"/></g></g>
-      <g class="x" style="animation-delay:-8s"><g class="y" style="animation-delay:-14s"><use href="#s"/></g></g>
-      <g class="x" style="animation-delay:-12s"><g class="y" style="animation-delay:-18s"><use href="#s"/></g></g>
-      <g class="x" style="animation-delay:-16s"><g class="y" style="animation-delay:-22s"><use href="#s"/></g></g>
-      <g class="x" style="animation-delay:-20s"><g class="y" style="animation-delay:-26s"><use href="#s"/></g></g>
+      <g class="n1 x"><g class="y"><use href="#s"/></g></g>
+      <g class="n2 x"><g class="y"><use href="#s"/></g></g>
+      <g class="n3 x"><g class="y"><use href="#s"/></g></g>
+      <g class="n4 x"><g class="y"><use href="#s"/></g></g>
+      <g class="n5 x"><g class="y"><use href="#s"/></g></g>
+      <g class="n6 x"><g class="y"><use href="#s"/></g></g>
 
       <!-- Labels behind the globe -->
-      <g class="x"><g class="y" style="animation-delay:-6s"><g class="b" style="animation-delay:-6s"><use href="#c1"/></g></g></g>
-      <g class="x" style="animation-delay:-4s"><g class="y" style="animation-delay:-10s"><g class="b" style="animation-delay:-10s"><use href="#c2"/></g></g></g>
-      <g class="x" style="animation-delay:-8s"><g class="y" style="animation-delay:-14s"><g class="b" style="animation-delay:-14s"><use href="#c3"/></g></g></g>
-      <g class="x" style="animation-delay:-12s"><g class="y" style="animation-delay:-18s"><g class="b" style="animation-delay:-18s"><use href="#c4"/></g></g></g>
-      <g class="x" style="animation-delay:-16s"><g class="y" style="animation-delay:-22s"><g class="b" style="animation-delay:-22s"><use href="#c5"/></g></g></g>
-      <g class="x" style="animation-delay:-20s"><g class="y" style="animation-delay:-26s"><g class="b" style="animation-delay:-26s"><use href="#c6"/></g></g></g>
+      <g class="n1 x"><g class="y"><g class="b"><use href="#c1"/></g></g></g>
+      <g class="n2 x"><g class="y"><g class="b"><use href="#c2"/></g></g></g>
+      <g class="n3 x"><g class="y"><g class="b"><use href="#c3"/></g></g></g>
+      <g class="n4 x"><g class="y"><g class="b"><use href="#c4"/></g></g></g>
+      <g class="n5 x"><g class="y"><g class="b"><use href="#c5"/></g></g></g>
+      <g class="n6 x"><g class="y"><g class="b"><use href="#c6"/></g></g></g>
 
       <!-- Globe -->
       <circle r="88" fill="url(#ball)"/>
@@ -101,12 +100,12 @@
       <ellipse cx="-30" cy="-43" rx="34" ry="21" fill="url(#shine)" transform="rotate(-32 -30 -43)"/>
 
       <!-- Labels in front of the globe -->
-      <g class="x"><g class="y" style="animation-delay:-6s"><g class="f" style="animation-delay:-6s"><use href="#c1"/></g></g></g>
-      <g class="x" style="animation-delay:-4s"><g class="y" style="animation-delay:-10s"><g class="f" style="animation-delay:-10s"><use href="#c2"/></g></g></g>
-      <g class="x" style="animation-delay:-8s"><g class="y" style="animation-delay:-14s"><g class="f" style="animation-delay:-14s"><use href="#c3"/></g></g></g>
-      <g class="x" style="animation-delay:-12s"><g class="y" style="animation-delay:-18s"><g class="f" style="animation-delay:-18s"><use href="#c4"/></g></g></g>
-      <g class="x" style="animation-delay:-16s"><g class="y" style="animation-delay:-22s"><g class="f" style="animation-delay:-22s"><use href="#c5"/></g></g></g>
-      <g class="x" style="animation-delay:-20s"><g class="y" style="animation-delay:-26s"><g class="f" style="animation-delay:-26s"><use href="#c6"/></g></g></g>
+      <g class="n1 x"><g class="y"><g class="f"><use href="#c1"/></g></g></g>
+      <g class="n2 x"><g class="y"><g class="f"><use href="#c2"/></g></g></g>
+      <g class="n3 x"><g class="y"><g class="f"><use href="#c3"/></g></g></g>
+      <g class="n4 x"><g class="y"><g class="f"><use href="#c4"/></g></g></g>
+      <g class="n5 x"><g class="y"><g class="f"><use href="#c5"/></g></g></g>
+      <g class="n6 x"><g class="y"><g class="f"><use href="#c6"/></g></g></g>
     </g>
   </g>
 </svg>

@@ -4,39 +4,19 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-27AE60?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thirumalaivasangj3)
-[![GitHub](https://img.shields.io/badge/GitHub-27AE60?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thirumalaivasangj3)
-[![Live Project](https://img.shields.io/badge/Live_Project-27AE60?style=for-the-badge&logo=googlechrome&logoColor=white)](https://travelplanner.chennaimetrorail.org/)
-[![Email](https://img.shields.io/badge/Email-27AE60?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=thirumalaivasangj3&label=Profile+Views&color=27AE60&style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thirumalaivasangj3)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thirumalaivasangj3)
+[![Live Project](https://img.shields.io/badge/Live_Project-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://travelplanner.chennaimetrorail.org/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=thirumalaivasangj3&label=Profile+Views&color=12877f&style=for-the-badge)
 
 </div>
 
 <br/>
 
-## `> whoami`
-
-```yaml
-name        : Thirumalaivasan GJ
-role        : Generative AI & Full-Stack Developer | Cloud & DevOps
-education   : B.Tech CSE @ SRM Institute of Science and Technology (2022-2026)
-location    : Chennai, India
-
-interests:
-  - Generative AI + LLM Applications
-  - RAG Pipelines + AI Systems
-  - Cloud Infrastructure + DevOps
-
-motto       : "Ship fast. Ship reliably. Ship often."
-```
-
-<br/>
-
-## What I Do
-
 <div align="center">
 
-<img src="./assets/orb-3d.svg" width="100%" alt="Glossy 3D globe orbited by Generative AI, RAG Pipelines, LLM Apps, Full-Stack, Cloud and DevOps" />
+<img src="./assets/whoami.svg" width="100%" alt="Thirumalaivasan GJ. Generative AI and Full-Stack Developer, Cloud and DevOps. B.Tech CSE at SRM Institute of Science and Technology, 2022 to 2026. Chennai, India. Interests: Generative AI and LLM applications, RAG pipelines and AI systems, cloud infrastructure and DevOps. Motto: Ship fast. Ship reliably. Ship often." />
 
 </div>
 
@@ -56,13 +36,13 @@ motto       : "Ship fast. Ship reliably. Ship often."
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=thirumalaivasangj3&show_icons=true&rank_icon=github&hide_border=true&border_radius=16&bg_color=effcf5&title_color=1f8f4e&icon_color=27AE60&text_color=14532d&ring_color=27AE60)
+![stats](https://github-readme-stats.vercel.app/api?username=thirumalaivasangj3&show_icons=true&rank_icon=github&border_radius=16&bg_color=ffffff&border_color=e2e8f0&title_color=12877f&icon_color=7C3AED&text_color=334155&ring_color=12877f)
 &nbsp;
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thirumalaivasangj3&layout=compact&hide_border=true&border_radius=16&bg_color=effcf5&title_color=1f8f4e&text_color=14532d)
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thirumalaivasangj3&layout=compact&border_radius=16&bg_color=ffffff&border_color=e2e8f0&title_color=12877f&text_color=334155)
 
 <br/>
 
-![streak](https://streak-stats.demolab.com?user=thirumalaivasangj3&hide_border=true&border_radius=16&background=effcf5&ring=27AE60&fire=27AE60&currStreakLabel=1f8f4e&currStreakNum=14532d&sideNums=14532d&sideLabels=1f8f4e&dates=3d7a58)
+![streak](https://streak-stats.demolab.com?user=thirumalaivasangj3&border_radius=16&background=ffffff&border=e2e8f0&stroke=e2e8f0&ring=12877f&fire=F59E0B&currStreakLabel=12877f&currStreakNum=1e293b&sideNums=1e293b&sideLabels=334155&dates=64748b)
 
 <br/>
 <br/>
@@ -81,13 +61,6 @@ motto       : "Ship fast. Ship reliably. Ship often."
 
 [![Space Invaders](./assets/game.gif)](https://github.com/thirumalaivasangj3)
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Thirumalaivasangj3/Thirumalaivasangj3/output/snake.svg" width="100%" alt="Snake animation of my GitHub contributions" />
-</picture>
-
 </div>
 
 <br/>
@@ -96,16 +69,16 @@ motto       : "Ship fast. Ship reliably. Ship often."
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-27AE60?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thirumalaivasangj3/)
-[![Gmail](https://img.shields.io/badge/thirumalaivasangj%40gmail.com-27AE60?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thirumalaivasangj3/)
+[![Gmail](https://img.shields.io/badge/thirumalaivasangj%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thirumalaivasangj@gmail.com)
 
 <br/>
 
 *Turning caffeine into deployable code since 2021*
 
-![Collaborations](https://img.shields.io/badge/Open_to-Collaborations-27AE60?style=flat-square)
-![Internships](https://img.shields.io/badge/Open_to-Internships-27AE60?style=flat-square)
-![Open Source](https://img.shields.io/badge/Open_to-Open_Source-27AE60?style=flat-square)
+![Collaborations](https://img.shields.io/badge/Open_to-Collaborations-12877f?style=flat-square)
+![Internships](https://img.shields.io/badge/Open_to-Internships-2563EB?style=flat-square)
+![Open Source](https://img.shields.io/badge/Open_to-Open_Source-7C3AED?style=flat-square)
 
 </div>
 
